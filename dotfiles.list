@@ -1,0 +1,16 @@
+# dotfiles.list - one path per line, listing the configs `dot` tracks.
+#
+# Lines starting with '#' are comments and blank lines are ignored
+# (the parser that enforces this arrives in a later phase).
+# Use '~' for your home directory; `dot` will expand it.
+#
+# A directory entry (e.g. ~/.config/nvim) means the whole folder.
+
+~/.zshrc
+~/.gitconfig
+~/.config/git
+~/.config/nvim
+~/.config/kitty
+~/.config/tmux
+~/.config/karabiner
+~/.config/starship.toml
